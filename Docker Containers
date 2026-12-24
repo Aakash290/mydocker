@@ -1,0 +1,52 @@
+Command	                                                                    Purpose
+docker ps                                                                	Running containers show karne ke liye
+docker ps -a	                                                            All containers including stopped containers show karne ke liye
+docker ps -q                                                            	Running containers ki sirf IDs show karne ke liye
+docker create [image]	                                                    Container create karne ke liye (start nahi hota)
+docker run [image]	                                                      Container create aur start karne ke liye
+docker run -d [image]	                                                    Background mein container run karne ke liye
+docker run -it [image]	                                                  Interactive terminal ke saath container run karne ke liye
+docker run --name [name] [image]                                         	Custom name ke saath container create karne ke liye
+docker run -p [host:container] [image]                                  	Host aur container port mapping ke liye
+docker start [container]                                                  Stopped container start karne ke liye
+docker stop [container]	                                                  Running container stop karne ke liye
+docker restart [container]                                              	Container restart karne ke liye
+docker kill [container]	                                                  Container ko forcefully stop karne ke liye
+docker rm [container]                                                    	Container delete karne ke liye
+docker rm -f [container]	                                                Running container ko forcefully delete karne ke liye
+docker exec -it [container] bash                                         	Running container ke andar bash shell open karne ke liye
+docker exec -it [container] sh	                                          Container ke andar sh shell open karne ke liye
+docker inspect [container]	                                              Container ki detailed information dekhne ke liye
+docker logs [container]	                                                  Container logs dekhne ke liye
+docker logs -f [container]	                                              Live logs dekhne ke liye
+docker top [container]	                                                  Container ke running processes dekhne ke liye
+docker stats	                                                            Running containers ka CPU, memory, network usage dekhne ke liye
+docker cp [source] [destination]	                                        Host aur container ke beech files copy karne ke liye
+docker rename [old] [new]	                                                Container ka naam change karne ke liye
+docker update [options] [container]	                                      Container resource configuration update karne ke liye
+docker pause [container]	                                                Container processes pause karne ke liye
+docker unpause [container]	                                              Paused container resume karne ke liye
+docker container prune	                                                  All stopped containers delete karne ke liye
+
+
+
+Example commands:
+docker ps
+docker ps -a
+docker run -d --name web nginx
+docker run -d -p 8080:80 --name nginx-web nginx
+docker create --name test nginx
+docker start test
+docker stop nginx-web
+docker restart nginx-web
+docker exec -it nginx-web bash
+docker logs -f nginx-web
+docker inspect nginx-web
+docker stats
+docker cp nginx-web:/etc/nginx/nginx.conf .
+docker rm -f nginx-web
+
+
+
+
+
