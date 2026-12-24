@@ -1,0 +1,34 @@
+Command	                                             Purpose
+docker compose version	                             Docker Compose version check karne ke liye
+docker compose up	                                   Compose services create aur start karne ke liye
+docker compose up -d	                               Background mein services start karne ke liye
+docker compose down	                                 Containers aur networks stop/delete karne ke liye
+docker compose down -v	                             Containers, networks aur associated volumes delete karne ke liye
+docker compose ps	                                   Compose project ke containers dekhne ke liye
+docker compose logs	                                 Services ke logs dekhne ke liye
+docker compose logs -f	                             Live logs dekhne ke liye
+docker compose build                                	Compose services ki images build karne ke liye
+docker compose pull	                                 Services ki images download karne ke liye
+docker compose start	                               Existing stopped services start karne ke liye
+docker compose stop	                                 Services stop karne ke liye
+docker compose restart	                             Services restart karne ke liye
+docker compose exec [service] [command]	             Running service ke andar command execute karne ke liye
+docker compose run [service] [command]	             One-time command ke liye new container run karne ke liye
+docker compose config	                               Compose YAML validate aur resolved configuration dekhne ke liye
+docker compose rm	                                   Stopped service containers remove karne ke liye
+docker compose top	                                 Services ke running processes dekhne ke liye
+docker compose up -d --build	                       Images rebuild karke services start karne ke liye
+
+Example commands:
+docker compose version
+docker compose up -d
+docker compose ps
+docker compose logs -f
+docker compose build
+docker compose up -d --build
+docker compose exec app bash
+docker compose stop
+docker compose start
+docker compose restart
+docker compose down
+docker compose down -v
