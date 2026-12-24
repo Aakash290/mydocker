@@ -1,0 +1,34 @@
+Command	                                   Purpose
+docker stats	                             Running containers ka resource usage check karne ke liye
+docker stats [container]	                 Specific container ka resource usage dekhne ke liye
+docker stats --no-stream	                 Current resource usage ka one-time snapshot lene ke liye
+docker logs [container]	                   Container logs check karne ke liye
+docker logs -f [container]	               Live logs monitor karne ke liye
+docker logs --tail [number] [container]	   Last specified number of log lines dekhne ke liye
+docker logs --since [time] [container]	   Specific time ke baad ke logs dekhne ke liye
+docker inspect [container]                	Container ki complete configuration aur state dekhne ke liye
+docker top [container]	                    Container ke running processes check karne ke liye
+docker events                             	Docker daemon ke real-time events dekhne ke liye
+docker system df	                          Docker disk usage check karne ke liye
+docker system df -v	                        Detailed Docker disk usage dekhne ke liye
+docker system info	                        Docker system ki information dekhne ke liye
+docker info	                                Docker engine ki detailed information dekhne ke liye
+docker version	                            Docker client aur server version check karne ke liye
+docker system prune	                        Unused Docker resources clean karne ke liye
+docker system prune -a	                    Unused images aur resources clean karne ke liye
+
+Example commands:
+docker stats
+docker stats mysql-db
+docker stats --no-stream
+docker logs app
+docker logs -f app
+docker logs --tail 100 app
+docker logs --since 30m app
+docker inspect app
+docker top app
+docker events
+docker system df -v
+docker system info
+docker version
+docker system prune
