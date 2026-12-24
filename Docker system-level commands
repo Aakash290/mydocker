@@ -1,0 +1,10 @@
+Command                           	Purpose
+docker version	                    Docker version check karne ke liye
+docker info	                        Docker engine information ke liye
+docker system df	                  Disk usage check karne ke liye
+docker system prune	                Unused resources cleanup ke liye
+docker context ls	                  Docker contexts list karne ke liye
+docker context show	                Current Docker context check karne ke liye
+docker context use [name]	          Docker context switch karne ke liye
+docker plugin ls	                  Installed Docker plugins check karne ke liye
+docker plugin install [name]	      Docker plugin install karne ke liye
