@@ -1,0 +1,36 @@
+Command	                                                         Purpose
+docker network ls	                                               All Docker networks show karne ke liye
+docker network create [name]                                     New network create karne ke liye
+docker network create -d bridge [name]	                         Bridge network create karne ke liye
+docker network inspect [name]	                                   Network ki detailed information check karne ke liye
+docker network rm [name]	                                       Network delete karne ke liye
+docker network connect [network] [container]	                   Existing container ko network se connect karne ke liye
+docker network disconnect [network] [container]	                 Container ko network se disconnect karne ke liye
+docker network prune	                                           Unused networks delete karne ke liye
+docker run --network [network] [image]	                         Specific network par container run karne ke liye
+docker run --network host [image]	                               Host networking mode mein container run karne ke liye
+docker run --network none [image]	                               Container ko external networking se isolate karne ke liye
+docker network create -d overlay [name]	                         Overlay network create karne ke liye (Swarm context)
+
+
+Example commands:
+docker network ls
+docker network create net1
+docker network create -d bridge mybridge
+docker network inspect net1
+docker run -d --name mysql-db --network net1 mysql
+docker network connect net1 app
+docker network disconnect net1 app
+docker network rm net1
+docker network prune
+docker run -d --network host nginx
+
+
+Important: Docker ke main network drivers:
+1. Bridge
+2. Host
+3. None
+4. Overlay
+5. Macvlan
+6. IPvlan
+
