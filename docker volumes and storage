@@ -1,0 +1,32 @@
+Command	                                              Purpose
+docker volume ls	                                    All Docker volumes list karne ke liye
+docker volume create [name]	                          New volume create karne ke liye
+docker volume inspect [name]	                        Volume ki detailed information dekhne ke liye
+docker volume rm [name]	                              Specific volume delete karne ke liye
+docker volume prune	                                  Unused volumes delete karne ke liye
+docker run -v [volume]:[path] [image]               	Named volume mount karne ke liye
+docker run --mount source=[volume],target=[path] [image]	Volume ko mount karne ke liye
+docker run -v [host-path]:[container-path] [image]	      Bind mount configure karne ke liye
+docker inspect [container]	                          Container ke mounts check karne ke liye
+docker cp [source] [destination]	                    Container aur host ke beech data copy karne ke liye
+docker system df -v                                 	Docker storage usage details check karne ke liye
+
+  Example commands:
+
+docker volume ls
+docker volume create mysql-data
+docker volume inspect mysql-data
+docker run -d --name mysql-db -v mysql-data:/var/lib/mysql mysql
+docker run -d --name nginx -v C:\Docker\data:/usr/share/nginx/html nginx
+docker inspect mysql-db
+docker volume rm mysql-data
+docker volume prune
+docker system df -v
+
+  Important concepts:
+- Named Volumes
+- Anonymous Volumes
+- Bind Mounts
+- tmpfs Mounts
+- Volume Drivers
+- Data Persistence
