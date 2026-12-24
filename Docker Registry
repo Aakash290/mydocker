@@ -1,0 +1,29 @@
+Command	                                                Purpose
+docker login	                                          Docker registry mein login karne ke liye
+docker logout	                                          Registry se logout karne ke liye
+docker search [name]	                                  Docker Hub par images search karne ke liye
+docker pull [image]	                                    Registry se image download karne ke liye
+docker push [image]	                                    Registry par image upload karne ke liye
+docker tag [image] [registry/image:tag]	                Image ko registry ke naam se tag karne ke liye
+docker manifest inspect [image]	                        Registry image ka manifest inspect karne ke liye
+docker image inspect [image]	                          Local image details check karne ke liye
+
+
+Example commands:
+
+docker login
+docker search nginx
+docker pull nginx:latest
+docker build -t myapp:v1 .
+docker tag myapp:v1 username/myapp:v1
+docker push username/myapp:v1
+docker pull username/myapp:v1
+docker logout
+
+
+Private Registry example:
+docker login registry.example.com
+docker tag myapp:v1 registry.example.com/myapp:v1
+docker push registry.example.com/myapp:v1
+docker pull registry.example.com/myapp:v1
+docker logout registry.example.com
