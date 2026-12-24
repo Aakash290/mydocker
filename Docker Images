@@ -1,0 +1,32 @@
+Docker images ko create, list, inspect, download, delete aur manage karne ke commands.
+Command                                                                	Purpose
+
+docker images	                                                          Local system ki saari images show karne ke liye
+docker images -a	                                                      All images including intermediate images show karne ke liye
+docker image ls	                                                        Images ki list dekhne ke liye
+docker pull [image:tag]	                                                Docker Hub se image download karne ke liye
+docker build -t [name:tag] [path]	                                      Dockerfile se image create karne ke liye
+docker build -t [name] .	                                              Current location se image build karne ke liye
+docker image inspect [image]	                                          Image ki complete details check karne ke liye
+docker image history [image]	                                          Image banane ki layer history dekhne ke liye
+docker image tag [source] [target]	                                    Image ko new tag dene ke liye
+docker image rm [image]	                                                Specific image delete karne ke liye
+docker rmi [image]	                                                    Image delete karne ke liye
+docker image prune	                                                    Unused dangling images delete karne ke liye
+docker image prune -a	                                                  Unused images delete karne ke liye
+docker save -o [file.tar] [image]	                                      Image ko TAR file mein save karne ke liye
+docker load -i [file.tar]	                                              TAR file se image load karne ke liye
+docker export	                                                          Container filesystem ko TAR mein export karne ke liye (image nahi)
+
+
+Example Commands:
+docker images
+docker pull nginx:latest
+docker build -t myapp .
+docker image inspect myapp
+docker image history myapp
+docker tag myapp myapp:v2
+docker rmi myapp
+docker image prune -a
+docker save -o myapp.tar myapp
+docker load -i myapp.tar
