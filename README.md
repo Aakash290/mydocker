@@ -1,2 +1,2 @@
 # mydocker
-all require commands add topic wise
+all require commands topic wise
