@@ -28,6 +28,14 @@ docker pause [container]	                                                Contain
 docker unpause [container]	                                              Paused container resume karne ke liye
 docker container prune	                                                  All stopped containers delete karne ke liye
 
+stop all containers 
+docker stop $(docker ps -aq)
+
+remove stop containers 
+docker rm $(docker ps -aq)
+
+Forcefully all containers remove karna (running + stopped)
+docker rm -f $(docker ps -aq)
 
 
 Example commands:
